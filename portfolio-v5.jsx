@@ -11,6 +11,7 @@ const SOCIAL_PREVIEW_VERSION = "19";
 const FEATURED_PROJECTS = [
   "structure-factory",
   "motif",
+  "mtrack",
   "claude-binder-lane",
   "stereofold",
   "codex-surface-atlas",
@@ -30,7 +31,7 @@ const PROJECT_GROUPS = [
     title: "BioTools",
     jp: "生命",
     blurb: "Bioinformatics, structural biology, lab tooling",
-    repos: ["motif", "claude-binder-lane", "stereofold", "codex-surface-atlas", "codex-binder-lane", "biovoice", "proteus"],
+    repos: ["motif", "mtrack", "claude-binder-lane", "stereofold", "codex-surface-atlas", "codex-binder-lane", "biovoice", "proteus"],
   },
   {
     key: "biosymphony",
@@ -157,6 +158,11 @@ const FALLBACK_DETAILS = {
     displayName: "Motif",
     blurb: "A molecular biology workbench for Claude Science. View maps and alignments, make entries and notes, and more — all without leaving Claude Science.",
     tags: ["TypeScript", "molecular-biology", "mcp"],
+  },
+  "mtrack": {
+    displayName: "mtrack",
+    blurb: "Measure microtubule growth and dynamics in microscopy movies with your AI agent. Ask in plain words, and the agent tracks the growing ends, reports the growth rate, and shows the tracks on your movie.",
+    tags: ["Python", "microscopy", "mcp"],
   },
   "biovoice": {
     displayName: "BioVoice",
