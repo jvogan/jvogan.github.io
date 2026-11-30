@@ -161,7 +161,7 @@ const FALLBACK_DETAILS = {
   },
   "mtrack": {
     displayName: "mtrack",
-    blurb: "Measure microtubule growth and dynamics in microscopy movies with your AI agent. Ask in plain words, and the agent tracks the growing ends, reports the growth rate, and shows the tracks on your movie.",
+    blurb: "Measure microtubule growth and dynamics in microscopy movies with your AI agent. Track growing ends, compare conditions, review the tracks on your movie, and go back and forth with Fiji.",
     tags: ["Python", "microscopy", "mcp"],
   },
   "biovoice": {
