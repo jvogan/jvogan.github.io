@@ -20,10 +20,12 @@ const FEATURED_PROJECTS = [
   "small-molecules",
   "genecluster",
   "ox-driver",
+  "trace2fold",
   "model-steering",
 ];
 
-// Featured repos by category. Order here controls section order on the page.
+// Featured repos by category. Order here controls section order on the page,
+// and matches the profile README (github.com/jvogan).
 // Any public repo NOT listed here is hidden, even if returned by the API.
 const PROJECT_GROUPS = [
   {
@@ -48,6 +50,13 @@ const PROJECT_GROUPS = [
     ],
   },
   {
+    key: "research",
+    title: "Evals & Interpretability",
+    jp: "研究",
+    blurb: "LLM benchmarks, model steering, interpretability",
+    repos: ["trace2fold", "model-steering", "vibethinker-3b-jlens"],
+  },
+  {
     key: "orchestration",
     title: "Orchestration",
     jp: "指揮",
@@ -68,19 +77,19 @@ const PROJECT_GROUPS = [
     blurb: "Agent skills, local speech, dev infra",
     repos: ["ai-chatbot-daneel", "Valar", "whisper-hud", "yt-agent"],
   },
-  {
-    key: "research",
-    title: "Research",
-    jp: "研究",
-    blurb: "Model steering and interpretability",
-    repos: ["model-steering", "vibethinker-3b-jlens"],
-  },
 ];
 
 // Hand-curated project copy keeps the public page clear even when the GitHub
 // API is reachable. Live API data still supplies href, owner, and timestamps.
 // Optional `owner` overrides the default `jvogan` owner for cross-org repos.
 const FALLBACK_DETAILS = {
+  "trace2fold": {
+    displayName: "Trace2Fold",
+    blurb: "An inverse-folding benchmark for LLMs: design a protein sequence from raw 3D coordinates, with no tools. ESMFold2 and Boltz-2 check how closely it folds into the target shape.",
+    tags: ["Python", "inverse-folding", "llm-benchmark"],
+    demoHref: "https://jvogan.github.io/trace2fold/",
+    demoLabel: "Explore the benchmark",
+  },
   "model-steering": {
     displayName: "Model Steering",
     blurb: "Model steering recipes, personalities, and examples, including Golden Gate Bridge Glimmer.",
@@ -268,6 +277,7 @@ function buildGroups(repoMap) {
             tags: curated.tags || base.tags,
             previewImage: curated.previewImage,
             demoHref: curated.demoHref,
+            demoLabel: curated.demoLabel,
             category: g.title,
             categoryKey: g.key,
             categoryJp: g.jp,
@@ -475,7 +485,7 @@ function ProjectCard({ project, index }) {
         <p className="card-blurb">{project.blurb}</p>
         {project.demoHref && (
           <a className="card-demo-link" href={project.demoHref} target="_blank" rel="noopener noreferrer">
-            Explore example campaign <span aria-hidden="true">↗</span>
+            {project.demoLabel || "Explore example campaign"} <span aria-hidden="true">↗</span>
           </a>
         )}
         <div className="card-foot">
