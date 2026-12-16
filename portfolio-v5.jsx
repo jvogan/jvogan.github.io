@@ -11,6 +11,7 @@ const SOCIAL_PREVIEW_VERSION = "19";
 const FEATURED_PROJECTS = [
   "structure-factory",
   "motif",
+  "obsidian-molbio",
   "mtrack",
   "claude-binder-lane",
   "stereofold",
@@ -33,7 +34,7 @@ const PROJECT_GROUPS = [
     title: "BioTools",
     jp: "生命",
     blurb: "Bioinformatics, structural biology, lab tooling",
-    repos: ["motif", "mtrack", "claude-binder-lane", "stereofold", "codex-surface-atlas", "codex-binder-lane", "biovoice", "proteus"],
+    repos: ["motif", "obsidian-molbio", "mtrack", "claude-binder-lane", "stereofold", "codex-surface-atlas", "codex-binder-lane", "biovoice", "proteus"],
   },
   {
     key: "biosymphony",
@@ -165,8 +166,15 @@ const FALLBACK_DETAILS = {
   },
   "motif": {
     displayName: "Motif",
-    blurb: "A molecular biology workbench for Claude Science. View maps and alignments, make entries and notes, and more — all without leaving Claude Science.",
+    blurb: "A molecular biology workbench for Claude Science and Codex. View maps and alignments, make entries and notes, and more — all without leaving Claude Science or Codex.",
     tags: ["TypeScript", "molecular-biology", "mcp"],
+  },
+  "obsidian-molbio": {
+    displayName: "MolBio",
+    blurb: "A molecular biology workbench in Obsidian. View plasmid maps, plan cloning, design primers, and keep your lab notebook and inventory as Markdown notes that you and your AI agents can both use.",
+    tags: ["TypeScript", "obsidian-plugin", "mcp"],
+    demoHref: "https://community.obsidian.md/plugins/molbio",
+    demoLabel: "Install in Obsidian",
   },
   "mtrack": {
     displayName: "mtrack",
