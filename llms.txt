@@ -13,7 +13,7 @@ The aim is to speed the pace of research so people can live healthier, longer li
 ## BioTools — bioinformatics, structural biology, lab tooling
 
 - [motif](https://github.com/jvogan/motif): A molecular biology workbench for Claude Science and Codex. View maps and alignments, make entries and notes, and more — all without leaving Claude Science or Codex. Overview: https://jvogan.github.io/motif-site/
-- [obsidian-molbio](https://github.com/jvogan/obsidian-molbio): A molecular biology workbench in Obsidian. View plasmid maps, plan cloning, design primers, and keep your lab notebook and inventory as Markdown notes that you and your AI agents can both use. Includes an MCP server for Claude Code, Codex, Gemini CLI, and other MCP clients. Install: https://community.obsidian.md/plugins/molbio
+- [obsidian-molbio](https://github.com/jvogan/obsidian-molbio): A molecular biology workbench in Obsidian. View plasmid maps, plan cloning, design primers, and keep your lab notebook and inventory as Markdown notes that you and your AI agents can both use. Includes an MCP server for Claude Code, Codex, Gemini CLI, and other MCP clients. Project page: https://jvogan.github.io/obsidian-molbio/ Install: https://community.obsidian.md/plugins/molbio
 - [mtrack](https://github.com/jvogan/mtrack): AI-native microscopy analysis. Ask your AI agent to track spots, measure microtubule dynamics, analyze changes over time and across conditions, and go back and forth with tools like ImageJ. Includes an MCP server and a skill for Claude Science, Claude Code, and Codex.
 - [claude-binder-lane](https://github.com/jvogan/claude-binder-lane): Design protein binders in Claude Science with the workflow from Anthropic's protein design study. Name a target and a budget, approve the plan, and get ranked candidates and predicted structures. Tools include BindCraft2, Boltz-2, and ESMFold2.
 - [stereofold](https://github.com/jvogan/stereofold): View your biological structures in interactive VR with Claude and Codex. Ask for a change by voice or text, and the agent cuts the protein open, colors a chain, or loads the next structure while you watch. Includes an MCP server and skills for Claude Code, Claude Science, and Codex. Project page: https://jvogan.github.io/stereofold/
@@ -35,7 +35,7 @@ The aim is to speed the pace of research so people can live healthier, longer li
 
 - [trace2fold](https://github.com/jvogan/trace2fold): An inverse-folding benchmark for LLMs: design a protein sequence from raw 3D coordinates, with no tools. ESMFold2 and Boltz-2 check how closely it folds into the target shape. Interactive benchmark: https://jvogan.github.io/trace2fold/
 - [model-steering](https://github.com/jvogan/model-steering): Model steering recipes, personalities, and examples, including Golden Gate Bridge Glimmer. Includes Qwen and Muse Glimmer recipes with recorded examples.
-- [vibethinker-3b-jlens](https://github.com/jvogan/vibethinker-3b-jlens): Explore VibeThinker-3B layer by layer with a Jacobian lens and an interactive viewer of saved model traces.
+- [vibethinker-3b-jlens](https://github.com/jvogan/vibethinker-3b-jlens): Explore VibeThinker-3B layer by layer with a Jacobian lens and an interactive viewer of saved model traces. Viewer: https://jvogan.github.io/vibethinker-3b-jlens/
 
 ## Orchestration — agent orchestration, Symphony, Linear, and cloud compute
 
@@ -51,4 +51,4 @@ The aim is to speed the pace of research so people can live healthier, longer li
 - [ai-chatbot-daneel](https://github.com/jvogan/ai-chatbot-daneel): Skill that scaffolds a multi-model chatbot for Telegram or Discord. Claude, GPT, Gemini, and OpenAI-compatible backends. Only approved users can reach it, with prompt injection blocked by default.
 - [Valar](https://github.com/jvogan/Valar): Local speech stack for Apple Silicon: TTS, ASR, forced alignment, voices, daemon, and MCP bridge.
 - [whisper-hud](https://github.com/jvogan/whisper-hud): System-wide voice-to-text for macOS. Hold a hotkey, speak, text appears at your cursor. OpenAI / Gemini / Apple Speech / local — bring your own keys.
-- [yt-agent](https://github.com/jvogan/yt-agent): AI Agent Tool for terminal-first YouTube search, download, catalog, and clip tooling on yt-dlp.
+- [yt-agent](https://github.com/jvogan/yt-agent): AI agent tool for terminal-first YouTube search, downloads, catalogs, and clips, built on yt-dlp.

@@ -102,6 +102,8 @@ const FALLBACK_DETAILS = {
     blurb: "Explore VibeThinker-3B layer by layer with a Jacobian lens and an interactive viewer of saved model traces.",
     tags: ["interpretability", "jacobian-lens", "VibeThinker-3B"],
     previewImage: "media/social-previews/vibethinker-3b-jlens.png",
+    demoHref: "https://jvogan.github.io/vibethinker-3b-jlens/",
+    demoLabel: "Explore the traces",
   },
   "ox-driver": {
     displayName: "Ox Driver",
@@ -173,8 +175,8 @@ const FALLBACK_DETAILS = {
     displayName: "MolBio",
     blurb: "A molecular biology workbench in Obsidian. View plasmid maps, plan cloning, design primers, and keep your lab notebook and inventory as Markdown notes that you and your AI agents can both use.",
     tags: ["TypeScript", "obsidian-plugin", "mcp"],
-    demoHref: "https://community.obsidian.md/plugins/molbio",
-    demoLabel: "Install in Obsidian",
+    demoHref: "https://jvogan.github.io/obsidian-molbio/",
+    demoLabel: "Explore MolBio",
   },
   "mtrack": {
     displayName: "mtrack",
@@ -237,7 +239,7 @@ const FALLBACK_DETAILS = {
   // It is the only card that keeps the mono treatment, which reads as deliberate
   // rather than as a second tier.
   "yt-agent": {
-    blurb: "AI Agent Tool for terminal-first YouTube search, download, catalog, and clip tooling on yt-dlp.",
+    blurb: "AI agent tool for terminal-first YouTube search, downloads, catalogs, and clips, built on yt-dlp.",
     tags: ["Python", "ai-agent", "agent-skill"],
   },
 };
