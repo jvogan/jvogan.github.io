@@ -24,12 +24,12 @@ The aim is to speed the pace of research so people can live healthier, longer li
 
 ## BioSymphony — agentic harnesses for biology and long-horizon agent orchestration
 
-- [small-molecules](https://github.com/BioSymphony/small-molecules): Small-molecule design workflows: choose tools, plan synthesis, dock ligands, and check ADMET.
-- [structure-factory](https://github.com/BioSymphony/structure-factory): AI-agent toolkit for structural biology: design binders, map structures, screen candidates, rank results, and prepare cloud-scale runs.
+- [small-molecules](https://github.com/BioSymphony/small-molecules): Small-molecule design workflows for AI agents: generate molecules, dock ligands, predict properties, and plan synthesis.
+- [structure-factory](https://github.com/BioSymphony/structure-factory): AI-agent toolkit for structural biology: design binders, predict and compare structures, screen candidates, and run locally or on cloud compute.
 - [bioprospector](https://github.com/BioSymphony/bioprospector): Biosynthetic route exploration for target molecules: find enzyme and gene candidates and turn pathway ideas into follow-up searches and experiments.
 - [genecluster](https://github.com/BioSymphony/genecluster): Genome-mining workflows for natural products: search public genomes and transcriptomes, compare candidate clusters, and plan follow-up work.
-- [cryocore](https://github.com/BioSymphony/cryocore): Cryo-EM workflows for maps, models, figures, state comparison, and local or cloud compute preparation.
-- [ferm-doe](https://github.com/BioSymphony/ferm-doe): Fermentation and biomanufacturing experiment planning: choose design families, check scale context, and prepare run packets.
+- [cryocore](https://github.com/BioSymphony/cryocore): Cryo-EM and cryo-ET workflows for AI agents: reconstruct maps, build and validate models, compare conformations, and make figures.
+- [ferm-doe](https://github.com/BioSymphony/ferm-doe): Fermentation experiment design for AI agents: generate designs, analyze results, and plan the next batch.
 
 ## Evals & Interpretability — LLM benchmarks, model steering, interpretability
 

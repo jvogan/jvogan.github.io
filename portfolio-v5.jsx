@@ -117,13 +117,13 @@ const FALLBACK_DETAILS = {
   },
   "small-molecules": {
     displayName: "Small Molecules",
-    blurb: "Small-molecule design workflows: choose tools, plan synthesis, dock ligands, and check ADMET.",
+    blurb: "Small-molecule design workflows for AI agents: generate molecules, dock ligands, predict properties, and plan synthesis.",
     tags: ["Python", "small-molecules", "drug-discovery"],
     owner: "BioSymphony",
   },
   "structure-factory": {
     displayName: "Structure Factory",
-    blurb: "AI-agent toolkit for structural biology: design binders, map structures, screen candidates, rank results, and prepare cloud-scale runs.",
+    blurb: "AI-agent toolkit for structural biology: design binders, predict and compare structures, screen candidates, and run locally or on cloud compute.",
     tags: ["Python", "structural-biology", "binders"],
     owner: "BioSymphony",
   },
@@ -141,13 +141,13 @@ const FALLBACK_DETAILS = {
   },
   "cryocore": {
     displayName: "CryoCore",
-    blurb: "Cryo-EM workflows for maps, models, figures, state comparison, and local or cloud compute preparation.",
+    blurb: "Cryo-EM and cryo-ET workflows for AI agents: reconstruct maps, build and validate models, compare conformations, and make figures.",
     tags: ["Python", "cryo-em", "structural-biology"],
     owner: "BioSymphony",
   },
   "ferm-doe": {
     displayName: "Ferm DoE",
-    blurb: "Fermentation and biomanufacturing experiment planning: choose design families, check scale context, and prepare run packets.",
+    blurb: "Fermentation experiment design for AI agents: generate designs, analyze results, and plan the next batch.",
     tags: ["Python", "fermentation", "biosafety"],
     owner: "BioSymphony",
   },
