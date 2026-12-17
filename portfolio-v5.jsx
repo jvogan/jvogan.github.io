@@ -40,7 +40,7 @@ const PROJECT_GROUPS = [
     key: "biosymphony",
     title: "BioSymphony",
     jp: "交響曲",
-    blurb: "Agentic harnesses for biology · long-horizon orchestration",
+    blurb: "Biology toolkits for AI agents · design, prediction, genome mining",
     repos: [
       "small-molecules",
       "structure-factory",
@@ -148,7 +148,7 @@ const FALLBACK_DETAILS = {
   "ferm-doe": {
     displayName: "Ferm DoE",
     blurb: "Fermentation experiment design for AI agents: generate designs, analyze results, and plan the next batch.",
-    tags: ["Python", "fermentation", "biosafety"],
+    tags: ["Python", "fermentation", "experiment-design"],
     owner: "BioSymphony",
   },
   "symphony-linear-starter": {
